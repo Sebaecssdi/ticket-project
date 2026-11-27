@@ -10,6 +10,13 @@ app.get('/health', (req: Request, res: Response) => {
     });
 });
 
+app.get('/tickets', (req: Request, res: Response) => {
+    res.status(200).json([{
+        title: 'Ticket 1',
+        description: 'Descripcion de ticket 1'
+    }]);
+});
+
 app.listen(port, () => {
     console.log("Abrio el server jej");
 });
