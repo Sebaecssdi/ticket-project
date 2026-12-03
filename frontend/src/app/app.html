@@ -1,0 +1,14 @@
+<html>
+<body>
+  <h1>Ticket hub</h1>
+  <h3>Lista de tickets</h3>
+  <ul> 
+    @for (ticket of tickets; track ticket.id) {
+      <li>ID: {{ ticket.id }} | Title: {{ ticket.title }} | Description: {{ ticket.description }} </li>
+    }
+  </ul>
+
+  
+
+</body>
+</html>
